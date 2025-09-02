@@ -1,0 +1,205 @@
+﻿@{
+    ViewData["Title"] = "Home Page";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Welcome</h1>
+    <p>Learn about <a href="https://learn.microsoft.com/aspnet/core">building Web apps with ASP.NET Core</a>.</p>
+</div>
+
+
+<h1> Ejercicios Tarea 1:</h1>
+
+<form action="">
+    <input type="radio" value="Ejercicio 1" name="Ejercicios" onclick="Ejercicio1()"> Ejercicio1 <br/>
+    <input type="radio" value="Ejercicio 2" name="Ejercicios" onclick="Ejercicio2()"> Ejercicio2 <br/>
+    <input type="radio" value="Ejercicio 3" name="Ejercicios" onclick="Ejercicio3()"> Ejercicio3 <br/>
+    
+
+    <br/>
+
+    <div id="ejercicio1"></div>
+
+    <br/>
+
+    <div id="ejercicio2"></div>
+
+    <br/>
+
+    <div id="ejercicio3"></div>
+
+    <br/>
+    <br/>
+
+
+    <h3> El Ejercicio 4 esta  <a href="/Home/Privacy">Aquí</a></h3>
+
+</form>
+
+<script>
+
+    // Ejercicio1:
+    function Ejercicio1(){
+        const contenedor1 = document.getElementById("ejercicio1");
+        
+
+        contenedor1.innerHTML =`
+
+                <h1>Ejercicio 1</h1>
+
+                <br/>
+            
+                <h1> Ejemplo de Listas </h1>
+                <h5>1. Mamifero </h5>
+                <div>
+                    <input type="radio" name="mamifero"> Propio de climas cálidos <br/>
+                    <input type="radio" name="mamifero"> De climas frios<br/>
+                </div>
+                <h5>2. Pájaros </h5>
+                <h5>3. Reptiles </h5>
+                <h5>4. Peces </h5>
+                <div>
+                    <input type="radio" name="peces">    De agua dulce<br/>
+                        <h5>      1. De la Selva </h5>
+                        <h5>      2. De la sierra </h5>
+                    <input type="radio" name="peces">    De agua salada<br/>
+                    <input type="radio" name="peces">    En agua salada y dulce<br/>
+
+            `;
+        
+    }
+
+    function Ejercicio2(){
+        const contenedor2 = document.getElementById("ejercicio2");
+        contenedor2.innerHTML = `
+
+            <h1> Ejercicio 2: </h1>
+            <br/>
+            <table border="1" cellpadding="5">
+                <tr style="background-color: rgb(59, 128, 79);"> 
+                    <th style="color: white";> METODOLOGÍAS / MARCOS DE TRABAJO </th>
+                    <th style="color: white";> LENGUAJES DE PROGRAMACIÓN </th>
+                </tr>
+
+                <tr style="background-color: rgb(90, 143, 230);">
+                    <td> RUP </td>
+                    <td> JAVA </td>
+                </tr>
+                <tr style="background-color: rgb(90, 143, 230);>
+                    <td> ICONIX </td>
+                    <td> PHP </td>
+                </tr>
+                <tr style="background-color: rgb(90, 143, 230);>
+                    <td> XP </td>
+                    <td> C# </td>
+                </tr>
+                <tr style="background-color: rgb(90, 143, 230);>
+                    <td> SCRUM </td>
+                    <td> PERL </td>
+                </tr>
+                <tr style="background-color: rgb(90, 143, 230);>
+                    <td> EUP </td>
+                    <td> C++ </td>
+                </tr>
+                <tr style="background-color: rgb(90, 143, 230);>
+                    <td> CDM </td>
+                    <td> PHYTON </td>
+                </tr>
+                <tr style="background-color: rgb(90, 143, 230);>
+                    <td > AUP </td>
+                    <td> RUBY </td>
+                </tr>
+            </table>`
+
+    }
+
+    function Ejercicio3(){
+        const contenedor3 = document.getElementById("ejercicio3");
+
+        contenedor3.innerHTML = `
+        <h1> Ejercicio 3 </h1>
+        <h4> Bienvenido al Supermercado Tarea1 </h4>
+        <h6> En aceites tenemos: </h6>
+        <p> Primor con un precio x litro de S/. 5.99 </p>
+        <p> Girasol con un precio x litro de S/. 5.50 </p>
+        <p> Cil con un precio x litro de S/. 4.50 </p>
+        <p> Cocinero con un precio x litro de S/. 4.70 </p>
+
+        <br/>
+
+        <h4> Ofrecemos un descuento según la cantidad de litros que compre. </h4>
+        <p> Si compra más de 10 litros de aceite tendrá un 12.5% de descuento </p>
+        <p> Si compra entre 7 a 10 litros de aceite tendrá un 10% de descuento </p>
+        <p> Si compra entre 4 a 6 litros de aceite tendrá un 7.5% de descuento </p>
+        <p> Si compra menos de 4 litros de aceite tendrá un 5% de descuento </p>
+
+        <h5> Seleccione la cantidad de litros de cada aceite que quiera comprar: </h5>
+
+        <p> Primor:  <input type="text" placeholder="Litros de Primor" id="Primor"> </p>
+        <p> Girasol: <input type="text" placeholder="Litros de Girasol" id="Girasol"> </p>
+        <p> Cil: <input type="text" placeholder="Litros de Cil" id="Cil"> </p>
+        <p> Cocinero: <input type="text" placeholder="Litros de Cocinero" id="Cocinero"> </p>
+
+        <button id="btn_Procesar" onClick="">Procesar Compra</button>
+        `;
+
+        const txtPrimor = document.getElementById("Primor");
+        const txtGirasol = document.getElementById("Girasol");
+        const txtCil = document.getElementById("Cil");
+        const txtCocinero = document.getElementById("Cocinero");
+
+        const botonCompra = document.getElementById("btn_Procesar");
+
+        botonCompra.addEventListener("click", ProcesarCompra);
+
+        function ProcesarCompra(){
+                let LitrosPrimor = parseInt(txtPrimor.value) || 0;
+                let LitrosGirasol = parseInt(txtGirasol.value) || 0;
+                let LitrosCil = parseInt(txtCil.value) || 0;
+                let LitrosCocinero = parseInt(txtCocinero.value) || 0;
+
+                let litrosTotales = LitrosPrimor + LitrosGirasol + LitrosCil + LitrosCocinero;
+
+
+                let CantidadPrimor = parseFloat(5.99 * (LitrosPrimor));
+                let CantidadGirasol = parseFloat(5.50 * (LitrosGirasol));
+                let CantidadCil = parseFloat(4.50 * (LitrosCil));
+                let CantidadCocinero = parseFloat(4.70 * (LitrosCocinero));
+
+                let CantidadTotal = CantidadPrimor + CantidadGirasol + CantidadCil + CantidadCocinero;
+
+
+
+                if(litrosTotales >= 10){
+                    CantidadTotal = CantidadTotal - (CantidadTotal*0.125);
+                    alert(`Usted compro en total ${litrosTotales} en aceites, obtuvo un 12.5% de descuento, usted en total pagaria S/${CantidadTotal.toFixed(2)}.`);
+                }
+                else if(litrosTotales >= 7 && litrosTotales < 10){
+                    CantidadTotal = CantidadTotal - (CantidadTotal*0.10);
+                    alert(`Usted compro en total ${litrosTotales} en aceites, y obtuvo un 10% de descuento, usted en total pagaria S/${CantidadTotal.toFixed(2)}.`);
+                }
+                else if(litrosTotales >= 4 && litrosTotales < 7){
+                    CantidadTotal = CantidadTotal - (CantidadTotal*0.075);
+                    alert(`Usted compro en total ${litrosTotales} en aceites, y obtuvo un 7.5% de descuento, usted en total pagaria S/${CantidadTotal.toFixed(2)}.`);
+                }
+                else if(litrosTotales < 4 && litrosTotales > 0){
+                    CantidadTotal = CantidadTotal - (CantidadTotal*0.05);
+                    alert(`Usted compro en total ${litrosTotales} en aceites, y obtuvo un 5% de descuento, usted en total pagaria S/${CantidadTotal.toFixed(2)}.`);
+                }else{
+                    alert("ERROR: Ingreso una cantidad negativa, vuelva a hacerlo. ");
+                }
+
+
+        }
+
+    }
+
+    
+
+</script>
+
+<style>
+    td{
+        color: white;
+    }
+</style>
