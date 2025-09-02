@@ -94,3 +94,4 @@ D:\Clases de cada semana de cada curso de la universidad\6to ciclo\Desarrollo ba
 D:\Clases de cada semana de cada curso de la universidad\6to ciclo\Desarrollo basado en plataformas\Ejercicios\Semana 2\Tarea\Tarea1WebApp\obj\Debug\net9.0\Tarea1WebApp.genruntimeconfig.cache
 D:\Clases de cada semana de cada curso de la universidad\6to ciclo\Desarrollo basado en plataformas\Ejercicios\Semana 2\Tarea\Tarea1WebApp\obj\Debug\net9.0\ref\Tarea1WebApp.dll
 D:\Clases de cada semana de cada curso de la universidad\6to ciclo\Desarrollo basado en plataformas\Ejercicios\Semana 2\Tarea\Tarea1WebApp\obj\Debug\net9.0\compressed\aeqkx748j5-z683rxsr0p.gz
+D:\Clases de cada semana de cada curso de la universidad\6to ciclo\Desarrollo basado en plataformas\Ejercicios\Semana 2\Tarea\Tarea1WebApp\obj\Debug\net9.0\Tarea1WebApp.sourcelink.json

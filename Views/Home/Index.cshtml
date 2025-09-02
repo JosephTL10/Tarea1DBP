@@ -172,29 +172,25 @@
 
                 if(litrosTotales >= 10){
                     CantidadTotal = CantidadTotal - (CantidadTotal*0.125);
-                    alert(`Usted compro en total ${litrosTotales} en aceites, obtuvo un 12.5% de descuento, usted en total pagaria S/${CantidadTotal.toFixed(2)}.`);
+                    alert(`Usted compro en total ${litrosTotales} litros en aceites, obtuvo un 12.5% de descuento, usted en total pagaria S/${CantidadTotal.toFixed(2)}.`);
                 }
                 else if(litrosTotales >= 7 && litrosTotales < 10){
                     CantidadTotal = CantidadTotal - (CantidadTotal*0.10);
-                    alert(`Usted compro en total ${litrosTotales} en aceites, y obtuvo un 10% de descuento, usted en total pagaria S/${CantidadTotal.toFixed(2)}.`);
+                    alert(`Usted compro en total ${litrosTotales} litros en aceites, y obtuvo un 10% de descuento, usted en total pagaria S/${CantidadTotal.toFixed(2)}.`);
                 }
                 else if(litrosTotales >= 4 && litrosTotales < 7){
                     CantidadTotal = CantidadTotal - (CantidadTotal*0.075);
-                    alert(`Usted compro en total ${litrosTotales} en aceites, y obtuvo un 7.5% de descuento, usted en total pagaria S/${CantidadTotal.toFixed(2)}.`);
+                    alert(`Usted compro en total ${litrosTotales} litros en aceites, y obtuvo un 7.5% de descuento, usted en total pagaria S/${CantidadTotal.toFixed(2)}.`);
                 }
                 else if(litrosTotales < 4 && litrosTotales > 0){
                     CantidadTotal = CantidadTotal - (CantidadTotal*0.05);
-                    alert(`Usted compro en total ${litrosTotales} en aceites, y obtuvo un 5% de descuento, usted en total pagaria S/${CantidadTotal.toFixed(2)}.`);
+                    alert(`Usted compro en total ${litrosTotales} litros en aceites, y obtuvo un 5% de descuento, usted en total pagaria S/${CantidadTotal.toFixed(2)}.`);
                 }else{
                     alert("ERROR: Ingreso una cantidad negativa, vuelva a hacerlo. ");
                 }
-
-
         }
 
     }
-
-    
 
 </script>
 
